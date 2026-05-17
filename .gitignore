@@ -3,3 +3,4 @@ secrets.h
 sketches/*/secrets.h
 __pycache__/
 *.pyc
+.claude/
